@@ -1,3 +1,3 @@
 * [The `postal` object]()
-* [ChannelDefinition]()
-* [SubscriptionDefinition]()
+* [`ChannelDefinition`]()
+* [`SubscriptionDefinition`]()
