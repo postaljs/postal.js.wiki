@@ -1,4 +1,4 @@
-The `postal.configuration` object provides the concrete implementations of the `bindingsResolver and the actual `bus` implementation (`localBus`, by default), as well as some 'constant' values used throughout postal (and attached here to allow plugins to take advantage of those values).
+The `postal.configuration` object provides the concrete implementations of the `bindingsResolver` and the actual `bus` implementation (`localBus`, by default), as well as some 'constant' values used throughout postal (and attached here to allow plugins to take advantage of those values).
 
 `postal.configuration` Members:
 
