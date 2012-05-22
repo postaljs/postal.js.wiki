@@ -1,6 +1,8 @@
 ## `postal.subscribe`
 
-***description:*** creates a subscription and returns a `SubscriptionDefinition` object.
+***description:*** creates a subscription for a given channel/topic.
+
+***returns:*** a `SubscriptionDefinition` object.
 
 #### `postal.subscribe( options );`
 
