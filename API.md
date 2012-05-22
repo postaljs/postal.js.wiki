@@ -8,4 +8,4 @@
     * [`linkChannels`](https://github.com/ifandelse/postal.js/wiki/postal.linkChannels)
     * [`utils`](https://github.com/ifandelse/postal.js/wiki/postal.utils)
 * [`ChannelDefinition`](https://github.com/ifandelse/postal.js/wiki/ChannelDefinition)
-* [`SubscriptionDefinition`]()
+* [`SubscriptionDefinition`](https://github.com/ifandelse/postal.js/wiki/SubscriptionDefinition)
