@@ -7,5 +7,5 @@
     * [`addWireTap`](https://github.com/ifandelse/postal.js/wiki/postal.addWireTap)
     * [`linkChannels`](https://github.com/ifandelse/postal.js/wiki/postal.linkChannels)
     * [`utils`](https://github.com/ifandelse/postal.js/wiki/postal.utils)
-* [`ChannelDefinition`]()
+* [`ChannelDefinition`](https://github.com/ifandelse/postal.js/wiki/ChannelDefinition)
 * [`SubscriptionDefinition`]()
