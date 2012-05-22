@@ -1,6 +1,8 @@
 ## `postal.publish`
 
-***description:*** publishes a message and returns the resulting envelope object.
+***description:*** publishes a message.
+
+***returns:*** the resulting envelope object
 
 ### Background
 There are two ways to publish messages in postal - using `postal.publish` or calling `publish` on a `ChannelDefinition` instance.  The `postal.publish` method call is provided for convenience so that you don't always need a reference to a `ChannelDefinition` in order to publish.
