@@ -1,11 +1,11 @@
-* [The `postal` object]()
-    * `configuration`
-    * `channelTypes`
-    * `channel`
-    * `subscribe`
-    * `publish`
-    * `addWireTap`
-    * `linkChannels`
-    * `utils`
+* [The `postal` object](https://github.com/ifandelse/postal.js/wiki/The-postal-object)
+    * [`configuration`](https://github.com/ifandelse/postal.js/wiki/postal.configuration)
+    * [`channelTypes`](https://github.com/ifandelse/postal.js/wiki/postal.channelTypes)
+    * [`channel`](https://github.com/ifandelse/postal.js/wiki/postal.channel)
+    * [`subscribe`](https://github.com/ifandelse/postal.js/wiki/postal.subscribe)
+    * [`publish`](https://github.com/ifandelse/postal.js/wiki/postal.publish)
+    * [`addWireTap`](https://github.com/ifandelse/postal.js/wiki/postal.addWireTap)
+    * [`linkChannels`](https://github.com/ifandelse/postal.js/wiki/postal.linkChannels)
+    * [`utils`](https://github.com/ifandelse/postal.js/wiki/postal.utils)
 * [`ChannelDefinition`]()
 * [`SubscriptionDefinition`]()
