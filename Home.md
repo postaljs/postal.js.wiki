@@ -5,7 +5,7 @@ Welcome to the postal.js wiki!
     * [What are Channels?]()
     * [What are Subscriptions?]()
 * [API Documentation](https://github.com/ifandelse/postal.js/wiki/API)
-* [Contributing to Postal]()
+* [Contributing to postal.js]()
 * [Plugins](https://github.com/ifandelse/postal.js/wiki/Plugins)
-* Projects/Apps Using Postal.js
+* Projects/Apps Using postal.js
 * [Blogs](https://github.com/ifandelse/postal.js/wiki/Blogs)
