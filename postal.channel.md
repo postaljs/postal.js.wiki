@@ -1,6 +1,8 @@
 ## `postal.channel`
 
-***description:*** returns a `ChannelDefinition` object (or a custom Channel, if a specific type is specified).
+***description:*** creates a `ChannelDefinition` object (or a custom Channel, if a specific type is specified).
+
+***returns:*** a `ChannelDefinition` instance (or a custom version of a `ChannelDefinition`)
 
 #### `postal.channel( topic );`
 
