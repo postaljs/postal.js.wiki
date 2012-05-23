@@ -1,6 +1,6 @@
 The `SubscriptionDefinition` constructor function returns an instance of a subscription - providing facilities around the callback subscribed to the specified channel & topic, as well as additional configuration options for the subscription's behavior.  You create new instances of a `SubscriptionDefinition` by either calling the [`postal.subscribe`]() method, or by calling `subscribe` on a [`ChannelDefinition`]() instance.
 
-Be sure to read [What are Subscription?]() for more background information.
+Be sure to read [What are Subscriptions?]() for more background information.
 
 ### `SubscriptionDefinition` instance members
 
