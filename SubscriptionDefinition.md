@@ -29,4 +29,4 @@ Member             | Description
 `withDelay`        | `withDelay( waitTime )` - where waitTime is the milliseconds interval to delay every `callback` invocation.  This is equivalent to a `setTimeout( callback, interval )`. 
 `withPriority`     | `withPriority( priority )` - where the priority argument is an integer specifying the order in which the subscription `callback` should be fired.  Lower number means higher priority.  
 `withThrottle`     | `withThrottle( interval )` - where the interval argument is an integer specifying a time interval in milliseconds during which the callback should only be fired **once**.
-`subscribe`        | `subscribe( callback )` - changes out the `callback` function which gets invoked if the subscription receives a message.
+`subscribe`        | `subscribe( callback )` - sets the `callback` function which gets invoked if the subscription receives a message.  (The `callback` is normally provided as an argument to the `SubscriptionDefinition` constructor function, but this helper method is provided to allow the original `callback` to be changed out.)
