@@ -1,5 +1,3 @@
-## What Are Subscriptions?
-
 In it's simplest form, a subscription is nothing more than a callback that gets invoked when a message it is interested in is published.  The postal.js [`SubscriptionDefinition`](https://github.com/ifandelse/postal.js/wiki/SubscriptionDefinition) wraps this simple idea with additional configuration options that allow some complex behaviors to be applied to how and when a subscription callback is invoked.
 
 When a subscription is created, a few things happen (this is assuming the `localBus` implementation is in use):
