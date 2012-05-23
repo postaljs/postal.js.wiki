@@ -1,5 +1,3 @@
-## What are Channels?
-
 In postal.js, channels are logical partitions of topics.  Many libraries providing a 'message bus' approach are single channel - meaning you primarily use a topic to subscribe and publish, and all subscriptions are effectively in a single queue/stack.  Channels logically separate groups of topics into separate 'queues'.  Channel names are unique, but topics can be duplicated on multiple channels.  It's much like an address - the same street name - or even house number - can appear in multiple cities, but the city makes it unique from the same number & street in a different city.
 
 ### Why Are Channels Useful?
