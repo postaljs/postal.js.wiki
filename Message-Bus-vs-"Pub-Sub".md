@@ -1,4 +1,4 @@
-JavaScript developers often throw around the term "pub/sub" when referring to a number of "observer/observable" patterns.  Quite technically, anything that "publishes" data that other components are interested in is a "publisher" and the listeners are "subscribers".
+JavaScript developers often throw around the term "pub/sub" when referring to a number of "observer/observable" patterns.  Quite technically, anything that "publishes" data that other components are interested in is a "publisher" and the listeners are "subscribers".  However, it's critical that developers understand that not all "pub/sub" approaches are interchangeable, and some work better in certain situations than others.  A message bus is a very specific form of "pub/sub", and it's implementation details will have a very different kind of impact on an application than if standard event delegation were used in its place.
 
 Consider the following approaches:
 
@@ -38,7 +38,7 @@ The first approach more closely follows the paradigm of **event delegation**.  S
 
 The second approach follows a "message bus" paradigm, where the subscribers expect a message body (or sometimes a full envelope).  The envelope is consistent for every publish - meaning that the subscriber callbacks all follow a common & consistent convention - yet the body of the data can vary as much as a publisher wants it to.
 
-**Both** approaches have strengths, though postal has staked itself on a design opinion that the second approach offers more flexibility with fewer drawbacks (for example, your subscribers are constantly changing method signatures, and it's possible to decorate a message envelope with metadata describing more about the message than just the data in the message body).
+**Both** approaches have strengths, though postal has staked itself on a design opinion that the second approach offers more flexibility with fewer drawbacks (for example, your subscribers are constantly changing method signatures, and it's possible to decorate a message envelope with metadata describing more about the message than just the data in the message body).  For internal events (within a module), the event delegation pattern is a great fit.  When it comes to communications _between_ modules, a message bus, with a standard envelope and channels to segment topics, offers much more power and flexibility.
 
 postal.js strongly adheres to the idea that a consistent 'envelope pattern' is essential.  Every postal message is structured with along these lines:
 
