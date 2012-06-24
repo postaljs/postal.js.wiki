@@ -1,5 +1,6 @@
 As I find posts/articles/slides/etc involving postal.js I will post them here.  Huge thanks to all the developers actively writing these!
 
+* [Going Postal with postal.js](http://sett.ociweb.com/sett/settJun2012.html) by [Nicholas Cloud](http://www.nicholascloud.com/) (probably the best postal.js overview!)
 * [Client-side Messaging in JavaScript - Part 1](http://freshbrewedcode.com/jimcowart/2011/12/05/client-side-messaging-with-postal-js-part-1/)
 * [Client-side Messaging in JavaScript - Part 2](http://freshbrewedcode.com/jimcowart/2012/02/02/client-side-messaging-in-javascript-part-2-postal-js/)
 * [Client-side Messaging in JavaScript - Part 3](http://freshbrewedcode.com/jimcowart/2012/03/19/client-side-messaging-in-javascript-part-3-anti-patterns/)
