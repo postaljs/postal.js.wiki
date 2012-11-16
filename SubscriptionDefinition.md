@@ -20,8 +20,9 @@ Member             | Description
 ------------------ | ------------- |
 `unsubscribe`      | method that removes the subscription from the message bus so that the `callback` will no longer be invoked. 
 `defer`            | configuration method that causes the subscription callback to be fired only when the current stack has cleared.  It's equivalent to `setTimeout( callback, 0 );`. 
-`disposeAfter`     | `disposeAfter( num )` - where the num argument is an integer value indicating the number of times you want the subscription `callback` to be invoked before auto-unsubscribing. 
-`ignoreDuplicates` | configuration method that causes identical consecutive messages to be ignored, firing the `callback` only once new data is published. 
+`disposeAfter`     | `disposeAfter( num )` - where the num argument is an integer value indicating the number of times you want the subscription `callback` to be invoked before auto-unsubscribing.
+`distinctUntilChanged` | configuration method that causes identical messages to be ignored, firing the `callback` only once new data is published.  
+`distinctUntilChanged` | configuration method that causes identical **consecutive** messages to be ignored, firing the `callback` only once new data is published. 
 `withConstraint`   | `withConstraint( predicate )` where the predicate argument is a function that returns true if the `callback` should fire, or false if it should not.  The predicate takes two args: `predicate( data, envelope );`   
 `withConstraints`  | `withConstraints( [ predicate1, predicate2 ] )` - same as `withConstraint`, except it takes an array of predicates, not just one.  
 `withContext`      | `withContext( context )` - where the context argument is the object which should be used as the "this" context when the `callback` is invoked. 
