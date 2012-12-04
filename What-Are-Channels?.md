@@ -8,7 +8,7 @@ A channel instance in postal can be passed around within a module and used to qu
 
 ### Extending Channels
 
-It's quite possible to create a custom channel type in postal.  The experimental [postal.socket](https://github.com/ifandelse/postal.socket) plugin has done just that.  Custom channel types should be registered to the `postal.channelTypes` namespace.  Simply create a name for your channel and use that name as the property name you add to `postal.channelTypes`, and assign the constructor function for your custom channel type as the value:
+It's quite possible to create a custom channel type in postal.  The experimental [postal.socket](https://github.com/postaljs/postal.socket) plugin has done just that.  Custom channel types should be registered to the `postal.channelTypes` namespace.  Simply create a name for your channel and use that name as the property name you add to `postal.channelTypes`, and assign the constructor function for your custom channel type as the value:
 
 ```javascript
 postal.channelTypes.myCustomChannelName = CustomChannelConstructorFn;
