@@ -1,7 +1,7 @@
 The `postal.channelTypes` object provides a namespace for the [`ChannelDefinition`]() constructor functions.
 
 ### Quick Background
-By default, postal provides a **local** channel - which acts as a reference to the built-in `ChannelDefinition` constructor function (which creates a local, in-memory channel).  However, it's possible for custom channel types to be created.  For example, the experimental [postal.socket](https://github.com/ifandelse/postal.socket) plugin implements a `websocket` channel type.  When the plugin is included, it creates a `websocket` member on the `postal.channelTypes` object, assigning the `SocketChannel` constructor function as the value.
+By default, postal provides a **local** channel - which acts as a reference to the built-in `ChannelDefinition` constructor function (which creates a local, in-memory channel).  However, it's possible for custom channel types to be created.  For example, the experimental [postal.socket](https://github.com/postaljs/postal.socket) plugin implements a `websocket` channel type.  When the plugin is included, it creates a `websocket` member on the `postal.channelTypes` object, assigning the `SocketChannel` constructor function as the value.
 
 ### How it's Used
 When the `postal.channel` method is called, it defaults to the **local** channelType, unless the user specifically overrides the channel type by providing the `options` argument to the `postal.channel` call.  For example:
