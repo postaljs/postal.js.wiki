@@ -31,7 +31,7 @@
 
   ***returns:*** an array of `SubscriptionDefinition` objects which are subscribed to the given channel & topic.
 
-  * `options` - a `ChannelDefinition` instance OR an object which contains:
+  * `options` - a `SubscriptionDefinition` instance OR an object which contains:
     * `channel` - (optional) channel name.  Uses `DEFAULT_CHANNEL` if not provided.
     * `topic` - a topic string
   * Example Usage:
