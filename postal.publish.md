@@ -24,23 +24,3 @@ var env = postal.publish({
     }
 });
 ```
-
-#### `postal.publish( topic, data );`
-
-* `topic` - the topic string,
-* `data` - the data to be published (i.e.- the message body)
-* Uses `DEFAULT_CHANNEL` for the channel name.
-* Example Usage:
-```javascript
-var env = postal.publish( "say.hello", { firstName: "Bugs", lastName: "Bunny" } );
-```
-
-#### `postal.publish( channel, topic, data );`
-
-* `channel` - channel name (string).
-* `topic` - the topic string,
-* `data` - the data to be published (i.e.- the message body)
-* Example Usage:
-```javascript
-var env = postal.publish( "greeting", "say.hello", { firstName: "Bugs", lastName: "Bunny" } );
-```
