@@ -10,7 +10,6 @@ Member             | Description
 `topic`            | The topic (string) binding.  It can be a wildcard or plain string topic.
 `callback`         | The function to be invoked when the subscription receives a message.  The callback takes two arguments: `callback(data, envelope)`, where `data` is the data publised, and `envelope` is the full message involve which includes (at a minimum) channel, topic, timeStamp and data.
 `constraints`      | an array of predicates added when `withConstraint` or `withConstraints` have been called.
-`maxCalls`         | an integer value set when `disposeAfter` has been called on the subscription, indicating how many times the subscription `callback` will fire until the subscription auto-unsubscribes. 
 `context`          | an object that will be used as the "this" context inside the `callback` function.
 
 ### `SubscriptionDefinition` prototype members
