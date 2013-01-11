@@ -6,5 +6,5 @@
     * [`addWireTap`](https://github.com/postaljs/postal.js/wiki/postal.addWireTap)
     * [`linkChannels`](https://github.com/postaljs/postal.js/wiki/postal.linkChannels)
     * [`utils`](https://github.com/postaljs/postal.js/wiki/postal.utils)
-* [`ChannelDefinition`](https://github.com/postaljs/postal.js/wiki/ChannelDefinition)
-* [`SubscriptionDefinition`](https://github.com/postaljs/postal.js/wiki/SubscriptionDefinition)
+    * [`ChannelDefinition`](https://github.com/postaljs/postal.js/wiki/ChannelDefinition)
+    * [`SubscriptionDefinition`](https://github.com/postaljs/postal.js/wiki/SubscriptionDefinition)
