@@ -1,6 +1,5 @@
 * [The `postal` object](https://github.com/postaljs/postal.js/wiki/The-postal-object)
     * [`configuration`](https://github.com/postaljs/postal.js/wiki/postal.configuration)
-    * [`channelTypes`](https://github.com/postaljs/postal.js/wiki/postal.channelTypes)
     * [`channel`](https://github.com/postaljs/postal.js/wiki/postal.channel)
     * [`subscribe`](https://github.com/postaljs/postal.js/wiki/postal.subscribe)
     * [`publish`](https://github.com/postaljs/postal.js/wiki/postal.publish)
