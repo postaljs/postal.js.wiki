@@ -27,7 +27,7 @@
   ```
 
 
-* #### `postal.utils.getSubscribersFor( channelDefinition );`
+* #### `postal.utils.getSubscribersFor( options );`
 
   ***returns:*** an array of `SubscriptionDefinition` objects which are subscribed to the given channel & topic.
 
@@ -36,12 +36,6 @@
     * `topic` - a topic string
   * Example Usage:
   ```javascript
-  // passing a ChannelDefinition
-  var channel = postal.channel( "orders", "customer.addItem" );
-  var results = postal.utils.getSubscribersFor( channel );
-  // OHSNAP!  Making subscribers mad since 2011...
-  _.each( results, function(sub) { sub.withDelay(4000); } );
-
   // passing an object literal
   var results = postal.utils.getSubscribersFor( { channel: "orders", topic: "customer.addItem" } );
   // OHSNAP!  Making subscribers mad since 2011...
