@@ -17,5 +17,5 @@ var defChannel = postal.channel();
 * `channelName` - a string value representing the name of the channel.
 * Example Usage:
 ```javascript
-var channel = postal.channel( "my.myopic.topic" );
+var channel = postal.channel( "myVeryOwnChannel" );
 ```
