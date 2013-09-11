@@ -7,9 +7,9 @@
 #### `postal.subscribe( options );`
 
 * `options` - on object that contains:
-    * `channel` - the channel name (string)
-    * `topic` - the topic name (string)
-    * `callback` - the callback to be fired when the subscription receives a message.  This callback can take up to two arguments (in this order):
+    * `channel` - (optional) the channel name (string)
+    * `topic` - (optional) the topic name (string)
+    * `callback` - (required!) the callback to be fired when the subscription receives a message.  This callback can take up to two arguments (in this order):
         * `data` - just the data published as the message body
         * `envelope` - the full envelope which includes (at a minimum):
             * `channel` - the channel on which the message was published
