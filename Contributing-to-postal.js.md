@@ -28,57 +28,55 @@ Curly braces *always* start on the SAME line. It's JavaScript, don't try to make
 
 In a nutshell, your code should look something like this (a la WebStorm's formatting example code):
 
-```javascript
-foo(
-	"demo",
-	{
-		title : "Demo",
-		width : 100
-	},
-	function() {
-		alert( "test" );
-	}
-);
+	foo(
+		"demo",
+		{
+			title : "Demo",
+			width : 100
+		},
+		function() {
+			alert( "test" );
+		}
+	);
 
-function foo( x, y, z ) {
-	bar( 1, b );
-	var i = 0;
-	var x = {0 : "zero", 1 : "one"};
-	var foo = function() {
-	}
-	if ( !i > 10 ) {
-		for ( var j = 0; j < 10; j++ ) {
-			switch ( j ) {
-				case 0:
-					value = "zero";
-				break;
-				case 1:
-					value = "one";
-				break;
-			}
-			var c = j > 5 ? "GT 5" : "LE 5";
+	function foo( x, y, z ) {
+		bar( 1, b );
+		var i = 0;
+		var x = {0 : "zero", 1 : "one"};
+		var foo = function() {
 		}
-	} else {
-		var j = 0;
-		try {
-			while ( j < 10 ) {
-				if ( i == j || j > 5 ) {
-					a[j] = i + j * 12;
+		if ( !i > 10 ) {
+			for ( var j = 0; j < 10; j++ ) {
+				switch ( j ) {
+					case 0:
+						value = "zero";
+					break;
+					case 1:
+						value = "one";
+					break;
 				}
-				i = (j << 2) & 4;
-				j++;
+				var c = j > 5 ? "GT 5" : "LE 5";
 			}
-			do {
-				j--;
-			} while ( j > 0 )
-		} catch ( e ) {
-			alert( "Failure: " + e.message );
-		} finally {
-			reset( a, i );
+		} else {
+			var j = 0;
+			try {
+				while ( j < 10 ) {
+					if ( i == j || j > 5 ) {
+						a[j] = i + j * 12;
+					}
+					i = (j << 2) & 4;
+					j++;
+				}
+				do {
+					j--;
+				} while ( j > 0 )
+			} catch ( e ) {
+				alert( "Failure: " + e.message );
+			} finally {
+				reset( a, i );
+			}
 		}
 	}
-}
-```
 
 ##TL;DR
 If we ask you to make any changes to your code formatting, please don't be upset. We love contribution! We just want to keep the project consistent and predictable on the mundane and boring things like code formatting so that our brain cycles get to focus on the fun and interesting problems we're trying to solve with libraries like postal.js!

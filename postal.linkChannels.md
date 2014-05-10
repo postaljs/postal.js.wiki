@@ -15,33 +15,33 @@ Sometimes - when it comes to abstracting 3rd party modules - you're faced with t
 * `destination` - an object (or an array of objects) that contains:
     * `topic` - (optional) a topic string OR a function which takes the source message's topic as an argument and returns a string value to be used as the new topic.
     * `channel` - (optional) a channel name (string).  Uses `DEFAULT_CHANNEL` if not provided.
-* Example Usage:
-```javascript
-// forwards any messages on the "greeting" channel, with a topic of "say.hello"
-// to the "salutations" channel, keeping the same topic
-var links = postal.linkChannels(
-    { channel: "greeting", topic: "say.hello"},
-    { channel: "salutations" }
-);
 
-// forwards any messages on the "greeting" channel, with a topic of "say.hello"
-// to the "salutations" channel, with a new topic "say.hi"
-var links = postal.linkChannels(
-    { channel: "greeting", topic: "say.hello"},
-    { channel: "salutations", topic: "say.hi" }
-);
+Example Usage:
 
-// forwards any messages on the "greeting" channel, with a topic of "say.hello"
-// to the "salutations" channel, with a new topic determined by time of day
-var links = postal.linkChannels(
-    { channel: "greeting", topic: "say.hello"},
-    {
-        channel: "salutations",
-        topic: function() {
-            return (new Date()).getAMPM() === "PM" ?
-                "say.good.evening" :
-                "say.good.morning"
+    // forwards any messages on the "greeting" channel, with a topic of "say.hello"
+    // to the "salutations" channel, keeping the same topic
+    var links = postal.linkChannels(
+        { channel: "greeting", topic: "say.hello"},
+        { channel: "salutations" }
+    );
+
+    // forwards any messages on the "greeting" channel, with a topic of "say.hello"
+    // to the "salutations" channel, with a new topic "say.hi"
+    var links = postal.linkChannels(
+        { channel: "greeting", topic: "say.hello"},
+        { channel: "salutations", topic: "say.hi" }
+    );
+
+    // forwards any messages on the "greeting" channel, with a topic of "say.hello"
+    // to the "salutations" channel, with a new topic determined by time of day
+    var links = postal.linkChannels(
+        { channel: "greeting", topic: "say.hello"},
+        {
+            channel: "salutations",
+            topic: function() {
+                return (new Date()).getAMPM() === "PM" ?
+                    "say.good.evening" :
+                    "say.good.morning"
+            }
         }
-    }
-);
-```
+    );

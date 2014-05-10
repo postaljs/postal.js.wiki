@@ -8,14 +8,11 @@ A channel instance in postal can be passed around within a module and used to qu
 
 ### Extending Channels
 
-The `ChannelDefinition` constructor function is exposed via `postal.ChannelDefinition`.  You can extend it by adding to the prototype - just remember, if you override core members, you may break core behavior.
+The `ChannelDefinition` constructor function is exposed via `postal.ChannelDefinition`.  You can extend it by adding to the prototype - just remember, if you override core members, you may break core behavior. The [postal.request-response](https://github.com/postaljs/postal.request-response) plugin is an example of extending the `ChannelDefintion.prototype`.
 
 ### Getting an instance of a channel
 
-```javascript
-// Getting the default postal channel (default channel name is "/"
-var defaultChannel = postal.channel();
-
-// Getting a named channel
-var uiChannel = postal.channel( 'ui' );
-```
+	// Default channel is "\"
+	var defaultChannel = postal.channel();
+	// Getting a named channel:
+	var uiChannel = postal.channel( "ui" );

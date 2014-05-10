@@ -13,14 +13,14 @@ There are two ways to publish messages in postal - using `postal.publish` or cal
     * `channel` - (optional) channel name (string).  Uses `DEFAULT_CHANNEL` if no channel is provided.
     * `topic` - (required!) the topic string
     * `data` - (optional) value of any type.  This is effectively the message body.
-* Example Usage:
-```javascript
-var env = postal.publish({
-    channel: "greeting",
-    topic: "say.hello",
-    data: {
-        firstName: "Bugs",
-        lastName: "Bunny"
-    }
-});
-```
+
+Example Usage:
+
+	var env = postal.publish({
+		channel: "greeting",
+		topic: "say.hello",
+		data: {
+			firstName: "Bugs",
+			lastName: "Bunny"
+		}
+	});

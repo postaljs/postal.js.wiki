@@ -18,15 +18,14 @@
             * `data` - same as the first argument, the data published with the message
 
 Example Usage:
-```javascript
-var subscription = postal.subscribe({
-    channel: "Customer",
-    topic: "order.add.item",
-    callback: function(data, envelope) {
-        orderProcessor.addItem(data);
-    }
-});
 
-// to unsubscribe:
-subscription.unsubscribe();
-```
+    var subscription = postal.subscribe({
+        channel: "Customer",
+        topic: "order.add.item",
+        callback: function(data, envelope) {
+            orderProcessor.addItem(data);
+        }
+    });
+
+    // to unsubscribe:
+    subscription.unsubscribe();
