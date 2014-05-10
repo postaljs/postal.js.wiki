@@ -25,8 +25,8 @@ If you are using the full build of postal (and not the minimal build), then thes
 
 Member             | Description
 ------------------ | ------------- |
-`after` | allows you to add a custom "post-subscription-invocation" step which fires after every message has been processed. See [Conduit Integration]() for more info.
-`before` | allows  you to add a custom "pre-subscription-invocation" step which fires before every message is processed. See [Conduit Integration]() for more info.
+`after` | allows you to add a custom "post-subscription-invocation" step which fires after every message has been processed. See [Conduit Integration](https://github.com/postaljs/postal.js/wiki/Conduit-Integration) for more info.
+`before` | allows  you to add a custom "pre-subscription-invocation" step which fires before every message is processed. See [Conduit Integration](https://github.com/postaljs/postal.js/wiki/Conduit-Integration) for more info.
 `defer`            | configuration method that causes the subscription callback to be fired only when the current stack has cleared.  It's equivalent to `setTimeout( callback, 0 );`. 
 `disposeAfter`     | `disposeAfter( num )` - where the num argument is an integer value indicating the number of times you want the subscription `callback` to be invoked before auto-unsubscribing.
 `distinct` | configuration method that causes identical messages to be ignored, firing the `callback` only once new data is published.  
