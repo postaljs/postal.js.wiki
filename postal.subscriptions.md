@@ -2,3 +2,10 @@ Used to store existing subscriptions. Properties on `postal.subscriptions` repre
 
 For example, subscribing on the "ui" channel, with a topic binding of "some.#.topic" will result in a `postal.subscription` object similar to this:
 
+	{
+		ui : {
+			"some.#.topic" : [
+				// SubscriptionDefinition instance, etc.
+			]
+		}
+	}
