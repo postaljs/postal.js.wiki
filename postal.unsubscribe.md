@@ -2,3 +2,19 @@ Top-level method that takes a `SubscriptionDefinition` as an argument and unsubs
 
 Example:
 
+	var sub = postal.subscribe({
+		channel: "ui",
+		topic: "some.#.topic",
+		callback: function(d, e) {
+			// do something with data
+		}	
+	});
+
+	postal.unsubscribe(sub);
+
+	// it's also possible to do this:
+	// (i.e. - not pass a SubscriptionDefinition)
+	postal.unsubscribe({
+		channel: "ui",
+		topic: "some.#.topic"
+	});
