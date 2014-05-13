@@ -1,6 +1,6 @@
 ## `postal.addWireTap`
 
-***description:*** adds a [wiretap](http://www.enterpriseintegrationpatterns.com/WireTap.html) to the message bus. The wiretap is a callback that is invoked when **any** message is published.  It is often useful for logging and/or debugging purposes, but should not be used where a normal `SubscriptionDefinition` would be sufficient.  
+***description:*** adds a [wiretap](http://www.enterpriseintegrationpatterns.com/WireTap.html) to the message bus. The wiretap is a callback that is invoked when **any** message is published.  It is often useful for logging and/or debugging purposes, but should not be used where a normal `SubscriptionDefinition` would be sufficient. Extending postal through add-ons, however, might be a valid use-case for a non-logging/non-diagnostics wire tap. The [postal.federation](https://github.com/postaljs/postal.federation) base plugin for federating postal instances (between iframes/workers, for example, with [postal.xframe](https://github.com/postaljs/postal.xframe)) utilizes wire taps in order to collect messages to be sent to the remote instance(s) of postal.
 
 ***returns:*** an anonymous function that can be used to remove the wiretap (by invoking it).
 
