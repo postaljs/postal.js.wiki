@@ -1,4 +1,4 @@
-As of version 0.9.0, if you are using the full build of postal (not the minimal one), [ConduitJS](https://github.com/ifandelse/ConduitJS) is included as an embedded dependency.
+As of version 0.9.1, [ConduitJS](https://github.com/ifandelse/ConduitJS) is included as an external dependency (it was embedded in 0.9.0).
 
 ## Integration with SubscriptionDefinitions
 The subscribe method on the `SubscriptionDefinition.prototype` is made into a "conduit" - which means it supports a before and after "pipeline". In other words, it's possible to add behavior that will be executed before or after the subscription callback is invoked. As part of this integration, all of the "fluent configuration" options (like `.defer`, `withThrottle`, `withConstraint`, etc.) were refactored to be "before" steps. Any method that is made into a conduit will now have `before` and `after` methods attached to it, however, `before` and `after` methods have also been added to the `SubscriptionDefinition.prototype` in order to support fluent configuration/chaining just like the other prototype methods.
