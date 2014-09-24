@@ -1,6 +1,6 @@
 The `ChannelDefinition` constructor function creates an instance of a channel definition, providing a simple wrapper around subscribing to and publishing messages on a given channel.  The built-in `ChannelDefinition` is stored under `postal.ChannelDefinition`.  You create a new instance of a `ChannelDefinition` by calling the [`postal.channel`](https://github.com/postaljs/postal.js/wiki/postal.channel) method.
 
-Be sure to read [What are Channels?]() for more background information.
+Be sure to read [What are Channels?](https://github.com/postaljs/postal.js/wiki/What-Are-Channels%3F) for more background information.
 
 ### `ChannelDefinition` members:
 
