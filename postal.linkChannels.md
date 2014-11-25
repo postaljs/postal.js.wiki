@@ -1,5 +1,7 @@
 ## `postal.linkChannels`
 
+> NOTE: As of postal v0.11.0, `linkChannels` was extracted to live in a postal add-on: [postal.linked-channels](https://github.com/postaljs/postal.linked-channels). We'll keep this information here, but be aware you'll need to include this add-on if you want this behavior and are using postal v0.11 or greater.
+
 ***description:*** creates one-to-one, one-to-many or many-to-many links between channels, so that messages sent to a source channel are forwarded to the linked channels.
 
 ***returns:*** an array of `SubscriptionDefinition` objects, each one representing a linked channel.
