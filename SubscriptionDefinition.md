@@ -18,9 +18,9 @@ Member             | Description
 `before` | allows  you to add a custom "pre-subscription-invocation" step which fires before every message is processed. See [Conduit Integration](https://github.com/postaljs/postal.js/wiki/Conduit-Integration) for more info.
 `catch` | `catch(function(err) { */do something with err */ });` - allows  you to add an error handler that will be invoked if an exception is thrown in the subscription callback (this wraps the subscription callback invocation in a try/catch).
 `constraint` | `constraint( predicate )` where the predicate argument is a function that returns true if the `callback` should fire, or false if it should not.  The predicate takes two args: `predicate( data, envelope );`   
-`constraints` | TBD
-`context` | TBD
-`debounce` | TBD
+`constraints` | `constraints( [ predicate1, predicate2 ] )` - same as `constraint`, except it takes an array of predicates, not just one.  
+`context` | `context( context )` - where the context argument is the object which should be used as the "this" context when the `callback` is invoked. 
+`debounce` | `debounce( interval )` - where the interval argument is the milliseconds interval to use for debouncing the subscription `callback`.  A debounced subscription will not fire the callback until after the interval has elapsed.  If new messages arrive before the interval has elapsed, it starts over.
 `defer`            | configuration method that causes the subscription callback to be fired only when the current stack has cleared.  It's equivalent to `setTimeout( callback, 0 );`. 
 `delay` | TBD
 `disposeAfter`     | `disposeAfter( num )` - where the num argument is an integer value indicating the number of times you want the subscription `callback` to be invoked before auto-unsubscribing.
@@ -30,9 +30,9 @@ Member             | Description
 `once` | configuration method that causes the subscription to unsubscribe after it receives one message. 
 `subscribe`        | `subscribe( callback )` - sets the `callback` function which gets invoked if the subscription receives a message.  (The `callback` is normally provided as an argument to the `SubscriptionDefinition` constructor function, but this helper method is provided to allow the original `callback` to be changed out.)
 `unsubscribe`      | method that removes the subscription from the message bus so that the `callback` will no longer be invoked. 
-`withConstraint`   | [DEPRECATED, see `constraint`] 
-`withConstraints`  | `withConstraints( [ predicate1, predicate2 ] )` - same as `withConstraint`, except it takes an array of predicates, not just one.  
-`withContext`      | `withContext( context )` - where the context argument is the object which should be used as the "this" context when the `callback` is invoked. 
-`withDebounce`     | `withDebounce( interval )` - where the interval argument is the milliseconds interval to use for debouncing the subscription `callback`.  A debounced subscription will not fire the callback until after the interval has elapsed.  If new messages arrive before the interval has elapsed, it starts over.
+`withConstraint`   |  [ Deprecated @0.11.0, prefer `constraint` ] 
+`withConstraints`  |  [ Deprecated @0.11.0, prefer `constraints` ]
+`withContext`      |  [ Deprecated @0.11.0, prefer `context` ]
+`withDebounce`     |  [ Deprecated @0.11.0, prefer `debounce` ]
 `withDelay`        | `withDelay( waitTime )` - where waitTime is the milliseconds interval to delay every `callback` invocation.  This is equivalent to a `setTimeout( callback, interval )`. 
 `withThrottle`     | `withThrottle( interval )` - where the interval argument is an integer specifying a time interval in milliseconds during which the callback should only be fired **once**.
