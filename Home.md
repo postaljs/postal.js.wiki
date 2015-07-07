@@ -6,6 +6,7 @@ Welcome to the postal.js wiki!
     * [Message Bus vs "Pub/Sub"](https://github.com/postaljs/postal.js/wiki/Message-Bus-vs-%22Pub-Sub%22)
     * [What are Channels?](https://github.com/postaljs/postal.js/wiki/What-Are-Channels%3F)
     * [What are Subscriptions?](https://github.com/postaljs/postal.js/wiki/What-Are-Subscriptions%3F)
+    * [Envelopes](https://github.com/postaljs/postal.js/wiki/Envelopes)
 * [API Documentation](https://github.com/postaljs/postal.js/wiki/API)
 * [Contributing to postal.js](https://github.com/postaljs/postal.js/wiki/Contributing-to-postal.js)
 * [Plugins](https://github.com/postaljs/postal.js/wiki/Plugins)
