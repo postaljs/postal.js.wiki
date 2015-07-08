@@ -11,10 +11,3 @@ Example:
 	});
 
 	postal.unsubscribe(sub);
-
-	// it's also possible to do this:
-	// (i.e. - not pass a SubscriptionDefinition)
-	postal.unsubscribe({
-		channel: "ui",
-		topic: "some.#.topic"
-	});
