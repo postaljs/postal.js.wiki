@@ -15,12 +15,13 @@ A wiretap callback can take up to two arguments:
 
 Example Usage:
 
-	var tap = postal.addWireTap( function( d, e ) {
-	    console.log( JSON.stringify( e ) );
-	});
+```javascript
+var tap = postal.addWireTap( function( d, e ) {
+    console.log( JSON.stringify( e ) );
+});
 
-	// later, to remove the wiretap
-	tap();
-
+// later, to remove the wiretap
+tap();
+```
 
 Be sure to check out the [postal.diagnostics](https://github.com/postaljs/postal.diagnostics) add-on, which takes advantage of wire tap functionality.
