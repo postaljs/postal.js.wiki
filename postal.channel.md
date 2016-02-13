@@ -10,8 +10,9 @@
 
 Example Usage:
 
-	var defChannel = postal.channel();
-
+```javascript
+var defChannel = postal.channel();
+```
 
 #### `postal.channel( channelName );`
 
@@ -19,4 +20,6 @@ Example Usage:
 
 Example Usage:
 
-	var channel = postal.channel( "myVeryOwnChannel" );
+```javascript
+var channel = postal.channel( "myVeryOwnChannel" );
+```
