@@ -2,35 +2,37 @@ JavaScript developers often throw around the term "pub/sub" when referring to a 
 
 Consider the following approaches:
 
-    // over-simplified event delegation/broadcasting
-    var publisher = {
-        subscribers: [],
-        publish: function() {
-            var args = [].slice.call(arguments,0);
-            _.each(this.subscribers, function( subscriber ) {
-                subscriber.apply(this, args);
-            }
+```javascript
+// over-simplified event delegation/broadcasting
+var publisher = {
+    subscribers: [],
+    publish: function() {
+        var args = [].slice.call(arguments,0);
+        _.each(this.subscribers, function( subscriber ) {
+            subscriber.apply(this, args);
         }
     }
-    publisher.publish("George", "Washington", { country: "United States", year: 1791 } );
+}
+publisher.publish("George", "Washington", { country: "United States", year: 1791 } );
 
-    // over-simplified message bus
-    var msgBus = {
-        subscribers: [],
-        publish: function( data ) {
-            _.each(this.subscribers, function( subscriber ) {
-                subscriber.call(this, data);
-            }
+// over-simplified message bus
+var msgBus = {
+    subscribers: [],
+    publish: function( data ) {
+        _.each(this.subscribers, function( subscriber ) {
+            subscriber.call(this, data);
         }
     }
-    msgBus.publish({
-        firstName: "George",
-        lastName: "Washington",
-        otherData: {
-            country: "United States",
-            year: 1791
-        }
-    });
+}
+msgBus.publish({
+    firstName: "George",
+    lastName: "Washington",
+    otherData: {
+        country: "United States",
+        year: 1791
+    }
+});
+```
 
 The first approach more closely follows the paradigm of **event delegation**.  Subscribers add themselves to the queue and expect a _specific argument signature_ to be passed into their callbacks when the event is invoked.
 
@@ -42,17 +44,17 @@ The second approach follows a "message bus" paradigm, where the subscribers expe
 
 postal.js strongly adheres to the idea that a consistent 'envelope pattern' is essential.  Every postal message is structured with along these lines:
 
-
-    {
-        channel: "ChannelName",
-        topic: "Topic.String",
-        timeStamp: "2012-05-22T16:59:55.009Z",
-        data: {
-            firstName: "James",
-            lastName: "Madison"
-        }
+```javascript
+{
+    channel: "ChannelName",
+    topic: "Topic.String",
+    timeStamp: "2012-05-22T16:59:55.009Z",
+    data: {
+        firstName: "James",
+        lastName: "Madison"
     }
-
+}
+```
 
 Publishers can decorate the envelope with additional metadata - for example, a "replyTo" topic can be included, or a correlationId (which would tie several messages on a given channel/topic together as related).
 
