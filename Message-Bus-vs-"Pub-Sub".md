@@ -7,10 +7,10 @@ Consider the following approaches:
 var publisher = {
     subscribers: [],
     publish: function() {
-        var args = [].slice.call(arguments,0);
+        var args = [].slice.call(arguments, 0);
         _.each(this.subscribers, function( subscriber ) {
             subscriber.apply(this, args);
-        }
+        });
     }
 }
 publisher.publish("George", "Washington", { country: "United States", year: 1791 } );
@@ -21,7 +21,7 @@ var msgBus = {
     publish: function( data ) {
         _.each(this.subscribers, function( subscriber ) {
             subscriber.call(this, data);
-        }
+        });
     }
 }
 msgBus.publish({
